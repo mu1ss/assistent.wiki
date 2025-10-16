@@ -85,6 +85,7 @@ Premium access is linked to a **specific guild (server)** and is **non-transfera
 - Users cannot share Premium status across multiple guilds.  
 - The Bot reserves the right to verify subscription validity through linked payment providers.
 
+---
 
 ### 6.3 Payment and Renewal
 - Payments are handled through approved third-party platforms such as **Discord Subscriptions**, **Patreon**, or equivalent services.  
@@ -93,6 +94,7 @@ Premium access is linked to a **specific guild (server)** and is **non-transfera
 
 **Refunds** are not offered, except where required by applicable law.
 
+---
 
 ### 6.4 Transfer Policy
 
@@ -113,11 +115,13 @@ Transfer requests must be submitted via the **official Discord support server**:
 
 All transfer approvals are final and at the discretion of the Developers.
 
+---
 
 ### 6.5 Cancellation and Termination
 - Cancelling your Premium subscription will revoke Premium access at the end of the billing cycle.  
 - The Developers reserve the right to terminate Premium access in cases of abuse, chargebacks, or violation of these Terms.
 
+---
 
 ## 7. Prohibited Use
 
@@ -130,6 +134,7 @@ You may not use the Bot to:
 
 Violations may result in bans, blacklisting, or permanent loss of access.
 
+---
 
 ## 8. Ownership and Intellectual Property
 
@@ -137,6 +142,7 @@ Violations may result in bans, blacklisting, or permanent loss of access.
 - You are granted a **limited, revocable, non-exclusive license** to use the Bot within Discord.  
 - You may not reproduce, sell, or distribute the Bot or its components without written permission.
 
+---
 
 ## 9. Liability Disclaimer
 
@@ -146,6 +152,7 @@ Violations may result in bans, blacklisting, or permanent loss of access.
 
 You use the Bot **at your own risk**.
 
+---
 
 ## 10. Indemnification
 
@@ -153,6 +160,7 @@ You agree to indemnify and hold harmless the Developers and affiliates from any 
 - Your misuse of the Bot, or  
 - Violation of these Terms or Discord’s policies.
 
+---
 
 ## 11. Termination of Access
 
@@ -161,17 +169,20 @@ We reserve the right to:
 - Ban users, guilds, or IP addresses found violating these Terms.  
 - Delete stored data related to banned entities.
 
+---
 
 ## 12. Legal Jurisdiction
 
 - These Terms are governed by and interpreted under the laws of the **European Union** (EU).  
 - In case of disputes, the competent court will be located within the developer’s country of residence.
 
+---
 
 ## 13. Severability
 
 If any part of these Terms is found unenforceable or invalid, the remaining provisions shall remain in full force and effect.
 
+---
 
 ## 14. Contact and Support
 
@@ -181,10 +192,12 @@ If you have questions, issues, or transfer requests, contact us through:
 - **GitHub Issues:** (linked in the repository)  
 - **Developer Contact:** via the official server staff
 
+---
 
 ## 15. Acknowledgment
 
 By using the Assistant Discord Bot, you acknowledge that you have read, understood, and agreed to these Terms of Service.
 
+---
 
 © 2025 Assistant Discord Bot. All rights reserved.
