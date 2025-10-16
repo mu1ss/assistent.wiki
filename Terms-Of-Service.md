@@ -198,6 +198,3 @@ If you have questions, issues, or transfer requests, contact us through:
 
 By using the Assistant Discord Bot, you acknowledge that you have read, understood, and agreed to these Terms of Service.
 
----
-
-© 2025 Assistant Discord Bot. All rights reserved.
