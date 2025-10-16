@@ -1,0 +1,1 @@
+**© 2025 Assistant Discord Bot. All rights reserved.**
